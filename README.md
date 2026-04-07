@@ -9,26 +9,21 @@ Generate test audio files with gunshots, bird calls, or both for the Shaman dete
 ### Step 1: Install Dependencies
 
 ```bash
-pip install numpy scipy pydub
+pip install numpy scipy
 ```
-
-Also install ffmpeg (needed for MP3-to-WAV conversion):
-- **Mac**: `brew install ffmpeg`
-- **Windows**: Download from https://ffmpeg.org and add to PATH
-- **Linux**: `sudo apt install ffmpeg`
 
 ### Step 2: Download the Data
 
-The audio data (gunshots + bird calls) is hosted on Google Drive due to file size (~744 MB).
+The audio data (gunshots + bird calls, all WAV) is hosted on Google Drive (~744 MB).
 
 **[Download Dataset from Google Drive](https://drive.google.com/drive/folders/1vatbzghEARpUS0F2gXlV57nVFvvOHCQ4?usp=sharing)**
 
-After downloading, place the `Gunshots/` and `BirdCalls/` folders inside `Data/` so your project looks like this:
+After downloading, place the `Gunshots/` and `BirdCalls/` folders inside `Data/`:
 
 ```
 Audio Test Creation/
-├── simple_generator.py    <-- Main app
-├── run.py                 <-- Setup & launcher
+├── simple_generator.py
+├── run.py
 ├── README.md
 └── Data/
     ├── Gunshots/
@@ -124,37 +119,13 @@ For each node:
 
 ---
 
-## Bird Species (Osa Peninsula, Costa Rica)
-
-| Species | Scientific Name |
-|---------|-----------------|
-| Scarlet Macaw | Ara macao |
-| Great Tinamou | Tinamus major |
-| Fiery-billed Aracari | Pteroglossus frantzii |
-| Montezuma Oropendola | Psarocolius montezuma |
-| Black-hooded Antshrike | Thamnophilus bridgesi |
-
----
-
 ## Troubleshooting
 
 ### "No gunshot clips found"
-Make sure your gunshot folders are inside `Data/Gunshots/`:
-```
-Data/Gunshots/Colt1911_Zoom/
-Data/Gunshots/Glock9_Zoom/
-...
-```
+Make sure your gunshot folders are inside `Data/Gunshots/` with the `_Zoom` suffix.
 
 ### "No bird call clips found"
-Download the dataset from the Google Drive link above and place `BirdCalls/` inside `Data/`.
-
-### "pydub not available"
-Install pydub and ffmpeg:
-```bash
-pip install pydub
-brew install ffmpeg  # Mac
-```
+Download the dataset from the [Google Drive link](#step-2-download-the-data) above and place `BirdCalls/` inside `Data/`.
 
 ---
 
